@@ -1,10 +1,10 @@
-`export const RecentRecurringMockData = [```
-    `{ name: 'Apple Music', value: 50000 },`
-    `{ name: 'Amazon Prime', value: 25000 },`
-    `{ name: 'Utilities', value: 15000 },`
-    `{ name: 'Capital One', value: 7000 },`
-    `{ name: 'AMEX', value: 3000 },`
-  `];`
+`export const RecentRecurringMockData = [
+    { name: 'Apple Music', value: 50000 },
+    { name: 'Amazon Prime', value: 25000 },
+    { name: 'Utilities', value: 15000 },
+    { name: 'Capital One', value: 7000 },
+    { name: 'AMEX', value: 3000 },
+  ];`
 
   `export const MoneyEarnedMockData = [
   { name: 'January', amt: 2400 },
@@ -16,14 +16,14 @@
 ];`
 
 
-export const MockSavingsGoalData = [
+`export const MockSavingsGoalData = [
   { amount: '$15,000', position: '0%' }, 
   { amount: '$30,000', position: '25%' },
   { amount: '$45,000', position: '50%' },
   { amount: '$60,000', position: '75%' } // Assuming 75% 
-];
+];`
 
-export const ExpensesPeriodMockData = [
+`export const ExpensesPeriodMockData = [
   {
     period: "26-31 March",
     transactions: [
@@ -95,9 +95,9 @@ export const ExpensesPeriodMockData = [
       { category: "Utilities", amount: -80.00, time: "10:00 am", place: "Gas Company" },
     ],
   },
-];
+];`
 
-export const detailedData = {
+`export const detailedData = {
   Stocks: [
     { name: 'Apple', value: 20000 },
     { name: 'Microsoft', value: 20000 },
@@ -113,4 +113,4 @@ export const detailedData = {
   Cash: [
     { name: 'Savings Account', value: 42000 },
   ],
-};
+};`
