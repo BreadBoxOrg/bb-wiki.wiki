@@ -1,13 +1,19 @@
+# Financial Overview Code Snippets
 
-`export const RecentRecurringMockData = [`
-    `{ name: 'Apple Music', value: 50000 },`
-    `{ name: 'Amazon Prime', value: 25000 },`
-    `{ name: 'Utilities', value: 15000 },`
-    `{ name: 'Capital One', value: 7000 },`
-    `{ name: 'AMEX', value: 3000 },`
-  `];`
+Below are the code snippets for financial data including recurring expenses, monthly earnings, savings goals, expenses over periods, and detailed asset allocations.
 
-  export const MoneyEarnedMockData = [ 
+## Recurring Expenses
+
+```javascript
+export const RecentRecurringMockData = [
+  { name: 'Apple Music', value: 50000 },
+  { name: 'Amazon Prime', value: 25000 },
+  { name: 'Utilities', value: 15000 },
+  { name: 'Capital One', value: 7000 },
+  { name: 'AMEX', value: 3000 },
+];
+
+export const MoneyEarnedMockData = [ 
   { name: 'January', amt: 2400 },
   { name: 'February', amt: 2210 },
   { name: 'March', amt: 2290 },
