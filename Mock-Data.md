@@ -6,6 +6,8 @@
     { name: 'AMEX', value: 3000 },
   ];`
 
+***
+
   `export const MoneyEarnedMockData = [
   { name: 'January', amt: 2400 },
   { name: 'February', amt: 2210 },
