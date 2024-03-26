@@ -1,7 +1,5 @@
 `export const RecentRecurringMockData = [
     { name: 'Apple Music', value: 50000 },
-***
-
     { name: 'Amazon Prime', value: 25000 },
     { name: 'Utilities', value: 15000 },
     { name: 'Capital One', value: 7000 },
